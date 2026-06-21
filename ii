@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Amona ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(135deg,#ffd6e7,#ffc0cb,#ffe4ef);
+    font-family:'Segoe UI',sans-serif;
+}
+
+.heart{
+    position:absolute;
+    color:#ff4d88;
+    font-size:24px;
+    animation:floatUp linear infinite;
+    opacity:.8;
+}
+
+@keyframes floatUp{
+    from{transform:translateY(100vh) rotate(0deg);opacity:0;}
+    20%{opacity:1;}
+    to{transform:translateY(-120vh) rotate(360deg);opacity:0;}
+}
+
+.emoji{
+    position:absolute;
+    font-size:30px;
+    animation:spinFloat linear infinite;
+}
+
+@keyframes spinFloat{
+    from{transform:translateY(100vh) rotate(0deg);opacity:0;}
+    20%{opacity:1;}
+    to{transform:translateY(-120vh) rotate(720deg);opacity:0;}
+}
+
+.card{
+    position:relative;
+    z-index:10;
+    width:90%;
+    max-width:700px;
+    background:rgba(255,255,255,.35);
+    backdrop-filter:blur(12px);
+    border:3px solid rgba(255,255,255,.5);
+    border-radius:30px;
+    padding:35px;
+    text-align:center;
+    box-shadow:0 10px 40px rgba(255,105,180,.35);
+    animation:glow 3s infinite alternate;
+}
+
+@keyframes glow{
+    from{box-shadow:0 0 20px rgba(255,105,180,.3);}
+    to{box-shadow:0 0 45px rgba(255,105,180,.7);}
+}
+
+h1{
+    color:#ff2d75;
+    margin-bottom:20px;
+}
+
+.message{
+    color:#5a2340;
+    line-height:1.8;
+    font-size:18px;
+    font-weight:500;
+}
+
+.signature{
+    margin-top:20px;
+    color:#ff2d75;
+    font-size:22px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>❤️ My Dearest Amona ❤️</h1>
+
+    <div class="message">
+        I'm really sorry for last night 😔❤️.<br><br>
+
+        I know I promised that we would stay up together,
+        but I was extremely tired and fell asleep 💔.<br><br>
+
+        Please don’t be upset with me 😊❤️.<br>
+        You mean a lot to me 😔💕.<br><br>
+
+        I hope you forgive me ❤️🌷✨.
+    </div>
+
+    <div class="signature">
+        ❤️ With Love ❤️
+    </div>
+</div>
+
+<script>
+
+for(let i=0;i<40;i++){
+    let heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(5+Math.random()*8)+"s";
+    document.body.appendChild(heart);
+}
+
+const emojis=["💖","💕","🌹","✨","🥰","💗","💞"];
+
+for(let i=0;i<25;i++){
+    let e=document.createElement("div");
+    e.className="emoji";
+    e.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+    e.style.left=Math.random()*100+"vw";
+    e.style.animationDuration=(8+Math.random()*10)+"s";
+    document.body.appendChild(e);
+}
+
+</script>
+
+</body>
+</html>
